@@ -16,5 +16,6 @@
     "owner dependence",
     "adviser"
   ],
-  "privacyPolicyUrl": "https://peaksovereignsystems.com/privacy/"
+  "privacyPolicyUrl": "https://peaksovereignsystems.com/privacy/",
+  "icon": ".claude-plugin/icon.png"
 }
