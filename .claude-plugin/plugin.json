@@ -1,0 +1,20 @@
+{
+  "name": "peak-sovereign-adviser",
+  "displayName": "Peak Sovereign Systems For Advisers",
+  "version": "1.0.0",
+  "description": "For exit planners, accountants, fractional CFOs and M&A advisers. Run a Sovereign Reading on a client company and receive a one page brief on founder dependency to guide the conversation.",
+  "author": {
+    "name": "Peak Sovereign Systems",
+    "url": "https://peaksovereignsystems.com"
+  },
+  "homepage": "https://peaksovereignsystems.com",
+  "license": "MIT",
+  "keywords": [
+    "founder dependency",
+    "exit planning",
+    "key person risk",
+    "owner dependence",
+    "adviser"
+  ],
+  "privacyPolicyUrl": "https://peaksovereignsystems.com/privacy/"
+}
